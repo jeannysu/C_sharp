@@ -1,0 +1,14 @@
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/bin/Debug/net8.0/WriteandWriteline
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/bin/Debug/net8.0/WriteandWriteline.deps.json
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/bin/Debug/net8.0/WriteandWriteline.runtimeconfig.json
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/bin/Debug/net8.0/WriteandWriteline.dll
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/bin/Debug/net8.0/WriteandWriteline.pdb
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/WriteandWriteline.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/WriteandWriteline.AssemblyInfoInputs.cache
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/WriteandWriteline.AssemblyInfo.cs
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/WriteandWriteline.csproj.CoreCompileInputs.cache
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/WriteandWriteline.dll
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/refint/WriteandWriteline.dll
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/WriteandWriteline.pdb
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/WriteandWriteline.genruntimeconfig.cache
+/Users/jeannysu/C_sharp_projects/WriteandWriteline/obj/Debug/net8.0/ref/WriteandWriteline.dll

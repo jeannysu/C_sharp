@@ -1,0 +1,14 @@
+/Users/jeannysu/C_sharp_projects/Escape/bin/Debug/net8.0/Escape
+/Users/jeannysu/C_sharp_projects/Escape/bin/Debug/net8.0/Escape.deps.json
+/Users/jeannysu/C_sharp_projects/Escape/bin/Debug/net8.0/Escape.runtimeconfig.json
+/Users/jeannysu/C_sharp_projects/Escape/bin/Debug/net8.0/Escape.dll
+/Users/jeannysu/C_sharp_projects/Escape/bin/Debug/net8.0/Escape.pdb
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/Escape.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/Escape.AssemblyInfoInputs.cache
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/Escape.AssemblyInfo.cs
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/Escape.csproj.CoreCompileInputs.cache
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/Escape.dll
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/refint/Escape.dll
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/Escape.pdb
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/Escape.genruntimeconfig.cache
+/Users/jeannysu/C_sharp_projects/Escape/obj/Debug/net8.0/ref/Escape.dll

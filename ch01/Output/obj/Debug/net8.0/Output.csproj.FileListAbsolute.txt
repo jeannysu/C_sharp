@@ -1,0 +1,14 @@
+/Users/jeannysu/C_sharp_projects/ch01/Output/bin/Debug/net8.0/Output
+/Users/jeannysu/C_sharp_projects/ch01/Output/bin/Debug/net8.0/Output.deps.json
+/Users/jeannysu/C_sharp_projects/ch01/Output/bin/Debug/net8.0/Output.runtimeconfig.json
+/Users/jeannysu/C_sharp_projects/ch01/Output/bin/Debug/net8.0/Output.dll
+/Users/jeannysu/C_sharp_projects/ch01/Output/bin/Debug/net8.0/Output.pdb
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/Output.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/Output.AssemblyInfoInputs.cache
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/Output.AssemblyInfo.cs
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/Output.csproj.CoreCompileInputs.cache
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/Output.dll
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/refint/Output.dll
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/Output.pdb
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/Output.genruntimeconfig.cache
+/Users/jeannysu/C_sharp_projects/ch01/Output/obj/Debug/net8.0/ref/Output.dll
